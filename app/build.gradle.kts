@@ -21,7 +21,7 @@ android {
 //###############################################
 
     defaultConfig {
-        applicationId = ownerApplicationId
+        applicationId = com.jmc.carplayfull
         minSdk = 29
         targetSdk = 36
         // versionCode is the single source of truth (Play requires a monotonic integer;
